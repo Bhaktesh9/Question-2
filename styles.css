@@ -1,0 +1,156 @@
+:root {
+    --gap: 1rem;
+    --max-width: 900px;
+    --accent: #0b76ef;
+}
+
+* {
+    box-sizing: border-box
+}
+
+html,
+body {
+    height: 100%
+}
+
+body {
+    font-family: system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+    background: #f7f9fc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.site-header {
+    max-width: var(--max-width);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--gap)
+}
+
+#analytics {
+    font-size: 0.95rem;
+    color: #333
+}
+
+#app-main {
+    max-width: var(--max-width);
+    width: 100%
+
+}
+
+.controls {
+    margin-bottom: var(--gap)
+}
+
+form {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center
+}
+
+label {
+    font-weight: 600
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 0.5rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px
+}
+
+button {
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: #fff
+}
+
+button:focus,
+input:focus {
+    outline: 3px solid rgba(11, 118, 239, 0.2);
+    outline-offset: 2px
+}
+
+.error {
+    color: #b91c1c;
+    margin-top: 0.25rem
+}
+
+#lists {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap)
+}
+
+.list-col {
+    background: #fff;
+    padding: 0.75rem;
+    border-radius: 6px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04)
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    min-height: 2rem
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.4rem 0;
+    border-bottom: 1px solid #f1f5f9
+}
+
+.task-left {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem
+}
+
+.task-title {
+    max-width: 28rem;
+    word-break: break-word
+}
+
+.small-btn {
+    background: transparent;
+    border: 1px solid #e2e8f0;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px
+}
+
+.delete-btn{
+    color: #b91c1c; /* red text */
+    border-color: rgba(185,28,28,0.15);
+    background: rgba(185,28,28,0.04);
+}
+.delete-btn:hover{
+    background: rgba(185,28,28,0.12);
+}
+.delete-btn:focus{
+    box-shadow: 0 0 0 3px rgba(185,28,28,0.15);
+    outline: none;
+}
+
+/* Responsive: one media query allowed */
+@media (min-width:481px) {
+    #lists {
+        flex-direction: row
+    }
+
+    .list-col {
+        width: 50%
+    }
+}

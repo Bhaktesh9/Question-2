@@ -1,0 +1,16 @@
+Architecture Decision Record - FocusTasks
+
+1) Closure Store
+- The store is implemented via createStore(storageKey) which encloses the tasks array and storageKey. The only way to mutate state is via the returned API (add/toggle/remove/list). This prevents global mutable state and keeps the module testable.
+
+2) Persistence
+- On each mutation the store persists JSON to localStorage under the key `focustasks_${SID4}`. On init, the store hydrates from localStorage if present.
+
+3) Rendering and XSS
+- All user-provided titles are rendered using textContent (no innerHTML). An explicit escapeHtml util exists but rendering uses textContent which is safe for this single-user client-only app. For server environments, server-side escaping and CSP are recommended.
+
+4) Event handling
+- Uses delegated listeners: one click listener on #lists for delete buttons, and one change listener on #lists for checkbox toggles. The Add control uses a single form submit handler so Enter works.
+
+5) Responsiveness and accessibility
+- Mobile-first CSS; one media query at 481px to switch to two-column layout. Inputs have labels and visible focus styles.
