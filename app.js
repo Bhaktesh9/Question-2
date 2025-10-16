@@ -175,9 +175,3 @@ form.addEventListener('submit', function (ev) {
 // Initial render
 render();
 
-/*
-Micro-explanations:
-1) Closure store testability/mutation: The tasks array is declared inside createStore and only mutated by the returned API. This prevents accidental external mutation (no global "tasks"), making unit testing easier because the store's behaviour is controlled by inputs/outputs and can be re-created per test.
-
-2) Escaping explanation: The escaping occurs by setting textContent on elements (see span.textContent = item.title). This ensures user input is never interpreted as HTML in the client. Note: this client-side escaping is sufficient for XSS prevention in this single-user client app, but server-rendered or multi-user contexts require server-side escaping and a strict CSP to prevent payloads from reaching clients.
-*/

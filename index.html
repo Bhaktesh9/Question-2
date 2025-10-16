@@ -1,40 +1,43 @@
 <!doctype html>
 <html lang="en">
-  <head>
+
+<head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>FocusTasks 3583</title>
     <link rel="stylesheet" href="styles.css">
-  </head>
-  <body>
+</head>
+
+<body>
     <header class="site-header">
-      <h1 id="app-title">FocusTasks 3583</h1>
-      <div id="analytics" aria-live="polite">Active: 0 · Done: 0 · Done %: 0.0%</div>
+        <h1 id="app-title">FocusTasks 3583</h1>
+        <div id="analytics" aria-live="polite">Active: 0 · Done: 0 · Done %: 0.0%</div>
     </header>
 
     <main id="app-main">
-      <section class="controls">
-        <form id="add-form">
-          <label for="task-input">Add task</label>
-          <input id="task-input" name="title" type="text" autocomplete="off" />
-          <button type="submit">Add</button>
-        </form>
-        <div id="error" role="status" aria-live="assertive" class="error" hidden></div>
-      </section>
+        <section class="controls">
+            <form id="add-form">
+                <label for="task-input">Add task</label>
+                <input id="task-input" name="title" type="text" autocomplete="off" />
+                <button type="submit">Add</button>
+            </form>
+            <div id="error" role="status" aria-live="assertive" class="error" hidden></div>
+        </section>
 
-      <section id="lists">
-        <article class="list-col">
-          <h2 id="active-heading">Active</h2>
-          <ul id="active-list" tabindex="0" aria-labelledby="active-heading"></ul>
-        </article>
+        <section id="lists">
+            <article class="list-col">
+                <h2 id="active-heading">Active</h2>
+                <ul id="active-list" tabindex="0" aria-labelledby="active-heading"></ul>
+            </article>
 
-        <article class="list-col">
-          <h2 id="done-heading">Done</h2>
-          <ul id="done-list" tabindex="0" aria-labelledby="done-heading"></ul>
-        </article>
-      </section>
+            <article class="list-col">
+                <h2 id="done-heading">Done</h2>
+                <ul id="done-list" tabindex="0" aria-labelledby="done-heading"></ul>
+            </article>
+        </section>
     </main>
 
     <script src="app.js" type="module"></script>
-  </body>
+</body>
+
 </html>
